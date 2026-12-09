@@ -9,7 +9,7 @@
 <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776ab.svg?logo=python&logoColor=white" alt="Python 3.10+" /></a>
 <a href="https://github.com/Apurv-Bharadiya/HydroRAS-Kit/blob/main/CITATION.cff"><img src="https://img.shields.io/badge/Citation-CITATION.cff-84cc16.svg" alt="Citation CFF" /></a>
 <a href="https://doi.org/10.5281/zenodo.25002180"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25002180.svg" alt="DOI: 10.5281/zenodo.25002180" /></a>
-
+<a href="https://pypi.org/project/hydroras-kit/"><img src="https://img.shields.io/pypi/v/hydroras-kit?color=0f4c81&logo=pypi&logoColor=white" alt="PyPI" /></a>
 <p>
   <a href="#overview">Overview</a> ·
   <a href="#system-architecture">Architecture</a> ·
