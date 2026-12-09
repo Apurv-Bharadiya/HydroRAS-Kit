@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hydroras-kit"
+version = "1.0.0"
+description = "Enterprise HEC-RAS .hdf post-processing, flood hazard classification, and stage-discharge rating curve toolkit."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Apurv Bharadiya" }]
+keywords = ["hec-ras", "hdf5", "hydraulics", "flood-modeling", "rating-curve", "hydrology"]
+dependencies = [
+  "h5py>=3.10",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "pandas>=2.1",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+hydroras = "hydroras.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

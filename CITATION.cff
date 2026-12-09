@@ -1,0 +1,19 @@
+﻿cff-version: 1.2.0
+message: "If you use HydroRAS-Kit in your hydraulic modeling or research, please cite it as below."
+title: "HydroRAS-Kit: Enterprise HEC-RAS .hdf Post-Processing & Rating-Curve Python Toolkit"
+version: 1.0.0
+date-released: 2026-12-09
+url: "https://github.com/Apurv-Bharadiya/HydroRAS-Kit"
+authors:
+  - family-names: "Bharadiya"
+    given-names: "Apurv"
+    orcid: "https://orcid.org/0009-0009-1556-0899"
+    affiliation: "L.D. College of Engineering, Ahmedabad"
+keywords:
+  - HEC-RAS
+  - HDF5
+  - Hydraulic Modeling
+  - Rating Curve
+  - Flood Hazard Mapping
+  - Water Resources Engineering
+license: MIT

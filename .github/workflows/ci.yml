@@ -1,0 +1,20 @@
+﻿name: HydroRAS-Kit CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-and-cli:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e ".[dev]"
+      - run: pytest -v
+      - run: hydroras demo --output data/ci_sample.p01.hdf
+      - run: hydroras analyze data/ci_sample.p01.hdf --out-dir outputs
