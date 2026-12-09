@@ -4,13 +4,25 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hydroras-kit"
-version = "1.0.0"
+version = "1.0.1"
 description = "Enterprise HEC-RAS .hdf post-processing, flood hazard classification, and stage-discharge rating curve toolkit."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Apurv Bharadiya" }]
 keywords = ["hec-ras", "hdf5", "hydraulics", "flood-modeling", "rating-curve", "hydrology"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Hydrology",
+]
 dependencies = [
   "h5py>=3.10",
   "numpy>=1.26",
@@ -21,6 +33,12 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/Apurv-Bharadiya/HydroRAS-Kit"
+Documentation = "https://apurv-bharadiya.github.io/HydroRAS-Kit/"
+Repository = "https://github.com/Apurv-Bharadiya/HydroRAS-Kit"
+Issues = "https://github.com/Apurv-Bharadiya/HydroRAS-Kit/issues"
 
 [project.scripts]
 hydroras = "hydroras.cli:main"
