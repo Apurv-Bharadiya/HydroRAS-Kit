@@ -3,6 +3,7 @@ message: "If you use HydroRAS-Kit in your hydraulic modeling or research, please
 title: "HydroRAS-Kit: Enterprise HEC-RAS .hdf Post-Processing & Rating-Curve Python Toolkit"
 version: 1.0.0
 date-released: 2026-12-09
+doi: "10.5281/zenodo.25002180"
 url: "https://github.com/Apurv-Bharadiya/HydroRAS-Kit"
 authors:
   - family-names: "Bharadiya"
