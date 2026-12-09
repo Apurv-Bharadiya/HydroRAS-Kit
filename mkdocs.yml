@@ -1,0 +1,47 @@
+site_name: HydroRAS-Kit
+site_description: Python API & CLI Toolkit for USACE HEC-RAS 2D .hdf Post-Processing, Flood Hazard Classification & Rating-Curve Calibration
+site_url: https://apurv-bharadiya.github.io/HydroRAS-Kit/
+repo_url: https://github.com/Apurv-Bharadiya/HydroRAS-Kit
+repo_name: Apurv-Bharadiya/HydroRAS-Kit
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.arithmatex:
+      generic: true
+  - tables
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Quick Start & CLI: quickstart.md
+  - Python API: api.md
+  - Methodology & Equations: methodology.md
